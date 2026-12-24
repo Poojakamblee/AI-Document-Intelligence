@@ -1,0 +1,42 @@
+
+AI DOCUMENT INTELLIGENCE
+Date: 24 December 2026
+Task: Understand PDF Extraction and Extract Text Using Python
+
+1. Objective:
+To understand how PDF text extraction works using Python.
+
+2. Tools Used:
+- Python
+- Jupyter Notebook
+- PyMuPDF
+- Pillow
+
+3. Work Completed:
+- Opened RPSC Recruitment 2026 PDF.
+- Identified that the PDF contains 10 pages.
+- Extracted available text using PyMuPDF.
+- Saved extracted text in RPSC_Extracted_Text.txt.
+- Identified pages with missing or incomplete text.
+- Converted all 10 PDF pages into PNG images.
+- Verified the converted images.
+
+4. Learning:
+- PyMuPDF extracts digitally available PDF text.
+- Scanned PDF pages may not contain directly extractable text.
+- OCR is used to recognize text inside scanned images.
+- PDF pages can be converted into images using PyMuPDF.
+
+5. Limitation:
+OCR was not implemented because a separate OCR application
+was not installed. Therefore, scanned pages still require OCR
+for complete text extraction.
+
+6. Output Files:
+- RPSC_Extracted_Text.txt
+- RPSC_Page_1.png to RPSC_Page_10.png
+- RPSC_PDF_Extraction.ipynb
+
+Conclusion:
+Successfully learned basic PDF text extraction, identified
+scanned-page limitations, and converted PDF pages into images.
