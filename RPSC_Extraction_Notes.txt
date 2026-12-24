@@ -1,0 +1,24 @@
+
+AI DOCUMENT INTELLIGENCE - TEAM B
+
+Project: Recruitment PDF Data Extraction
+Organization: Rajasthan Public Service Commission
+Recruitment: RAS & RTS Examination 2026-27
+
+Total Vacancies: 607
+State Services: 192
+Subordinate Services: 415
+
+Qualification: Graduation from a recognized university
+Age Limit: 21-40 years
+
+Application Start Date: 04 June 2026
+Application End Date: 03 July 2026
+
+Task Completed:
+Extracted recruitment information from an official PDF
+and converted the extracted details into a structured CSV file.
+
+Tools Used:
+Python, Jupyter Notebook, PyMuPDF, Pandas
+
